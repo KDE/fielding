@@ -115,6 +115,7 @@
     <p xml:lang="sv">Fielding gör det enkelt att testa ditt REST-programmeringsgränssnitt, och låter dig utföra förfrågningar med de mest använda HTTP-metoderna.</p>
     <p xml:lang="tr">Fielding; REST API’nizi kolayca sınamanıza izin verir. En çok kullanılan HTTP yöntemleri için istekler yapabilrsiniz.</p>
     <p xml:lang="uk">Fielding спрощує вам тестування вашого програмного інтерфейсу REST; програма надає вам змогу створювати запит для більшості використовуваних методів HTTP.</p>
+    <p xml:lang="zh-CN">Fielding 让您轻松测试您的 REST API，您可以使用它对最常用的 HTTP 方法提出请求。</p>
     <p xml:lang="zh-TW">Fielding 讓測試 REST API 變得容易，讓您使用最常用的 HTTP 方法進行請求。</p>
   </description>
   <screenshots>
@@ -153,6 +154,7 @@
       <caption xml:lang="tr">Bir GET isteği yapan ana görünüm</caption>
       <caption xml:lang="ug">ئاساسىي كۆرۈنۈشتە GET ئىلتىماسى ئىلتىماس قىلىۋاتىدۇ</caption>
       <caption xml:lang="uk">Основне вікно із запитом GET</caption>
+      <caption xml:lang="zh-CN">提出 GET 请求的主视图</caption>
       <caption xml:lang="zh-TW">主頁面，正在進行 GET 請求</caption>
     </screenshot>
   </screenshots>
