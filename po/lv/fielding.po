@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the fielding package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: fielding\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-05-21 00:48+0000\n"
-"PO-Revision-Date: 2026-11-11 12:20+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -42,7 +43,7 @@ msgstr "REST API testēšanas rīks"
 #: main.cpp:46
 #, kde-format
 msgid "© 2022 - 2023 KDE Community"
-msgstr "© 2022—2023 KDE kopiena"
+msgstr "© 2022–2023 KDE kopiena"
 
 #: main.cpp:47
 #, kde-format
