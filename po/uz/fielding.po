@@ -65,7 +65,7 @@ msgstr "Fielding"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Menu"
-msgstr "Menu"
+msgstr "Menyu"
 
 #: ui/Main.qml:37
 #, kde-format
