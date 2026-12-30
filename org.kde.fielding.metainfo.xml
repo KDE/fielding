@@ -79,7 +79,7 @@
   <summary xml:lang="tr">REST API’si Sınayıcısı</summary>
   <summary xml:lang="ug">REST API نى سىنايدۇ</summary>
   <summary xml:lang="uk">Перевірте ваші програмні інтерфейси REST</summary>
-  <summary xml:lang="uz">REST APIʼlaringizni sinab köring</summary>
+  <summary xml:lang="uz">REST APIlaringizni sinab köring</summary>
   <summary xml:lang="zh-CN">测试您的 REST API</summary>
   <summary xml:lang="zh-TW">測試您的 REST API</summary>
   <metadata_license>CC0-1.0</metadata_license>
@@ -117,7 +117,7 @@
     <p xml:lang="sv">Fielding gör det enkelt att testa ditt REST-programmeringsgränssnitt, och låter dig utföra förfrågningar med de mest använda HTTP-metoderna.</p>
     <p xml:lang="tr">Fielding; REST API’nizi kolayca sınamanıza izin verir. En çok kullanılan HTTP yöntemleri için istekler yapabilrsiniz.</p>
     <p xml:lang="uk">Fielding спрощує вам тестування вашого програмного інтерфейсу REST; програма надає вам змогу створювати запит для більшості використовуваних методів HTTP.</p>
-    <p xml:lang="uz">Fielding REST APIʼni sinab körişni osonlaştiradi, u eng köp işlatiladigan HTTP usullari böyiça sörovlar yuboriş imkonini beradi.</p>
+    <p xml:lang="uz">Fielding REST APIni sinab körişni osonlaştiradi, u eng köp işlatiladigan HTTP usullari böyiça sörovlar yuboriş imkonini beradi.</p>
     <p xml:lang="zh-CN">Fielding 让您轻松测试您的 REST API，您可以使用它对最常用的 HTTP 方法提出请求。</p>
     <p xml:lang="zh-TW">Fielding 讓測試 REST API 變得容易，讓您使用最常用的 HTTP 方法進行請求。</p>
   </description>
